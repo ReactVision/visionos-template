@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.88.3 — 7 December 2026
+
+Tracks `@reactvision/react-native-visionos` 0.88.3. Publish it after the fork's 0.88.3, which is already
+on npm.
+
+### Changed
+
+- **`template/package.json` pins the fork at 0.88.3**, which carries the 0.88.2 module-header fix and
+  builds the visionOS pods with `use_frameworks` on iOS. `react-native` and the `@react-native/*`
+  packages stay at 0.88.1.
+
 ## v0.88.1 — 15 November 2026
 
 Moves the template to React Native 0.88.1 and `@reactvision/react-native-visionos` 0.88.1, the line
