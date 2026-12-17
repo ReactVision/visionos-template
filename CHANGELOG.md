@@ -11,6 +11,11 @@ on npm.
   builds the visionOS pods with `use_frameworks` on iOS. `react-native` and the `@react-native/*`
   packages stay at 0.88.1.
 
+### Fixed
+
+- **A new project builds for visionOS.** `AppDelegate.swift` uses `RCTAppDependencyProvider` without
+  importing `ReactAppDependencyProvider`, so the build stopped with "cannot find in scope".
+
 ## v0.88.1 — 15 November 2026
 
 Moves the template to React Native 0.88.1 and `@reactvision/react-native-visionos` 0.88.1, the line
