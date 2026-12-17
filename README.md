@@ -67,7 +67,7 @@ Use your app's own name for `MyApp`: the generated Xcode project and app folder 
 
 The template version tracks the React Native line, and the `visionos/` folder is built for that
 same line. Its version number follows `@reactvision/react-native-visionos`, so the `react-native`
-it pins may be an earlier patch of the same line (template 0.86.4 pinned `react-native` 0.86.2; 0.88.1 pins 0.88.1). Mixing them is the thing to avoid: a `visionos/` folder from one React Native version
+it pins may be an earlier patch of the same line (template 0.86.4 pinned `react-native` 0.86.2; 0.88.3 pins 0.88.1). Mixing them is the thing to avoid: a `visionos/` folder from one React Native version
 against another needs manual reconciliation, and that reconciliation is exactly what this package
 exists to spare you.
 
